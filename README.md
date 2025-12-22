@@ -29,18 +29,18 @@ Features advanced scheduling, real-time analytics, status-based task coloring, a
 
 ## 🗂️ Folder Structure
 
-project-root/
-├── src/ # Flask backend
-│ ├── app.py
-│ └── venv/
-├── frontend/ # React frontend
-│ ├── src/
-│ │ ├── App.jsx
-│ │ ├── Analytics.jsx
-│ │ ├── App.css
-│ ├── package.json
-│ └── ...
-└── README.md
+project-root/   
+├── src/ # Flask backend   
+│ ├── app.py   
+│ └── venv/   
+├── frontend/ # React frontend   
+│ ├── src/   
+│ │ ├── App.jsx   
+│ │ ├── Analytics.jsx   
+│ │ ├── App.css   
+│ ├── package.json   
+│ └── ...   
+└── README.md   
 
 _Access frontend at http://localhost:3000_
 
